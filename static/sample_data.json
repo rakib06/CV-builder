@@ -1,0 +1,133 @@
+{
+  "basics": {
+    "name": "Rakibul Hasan",
+    "label": "Senior Specialist \u2013 Financial Crime Surveillance",
+    "email": "rakibul.hsn47@gmail.com",
+    "phone": "+880-XXX-XXXXXX",
+    "location": {
+      "city": "Dhaka",
+      "country": "Bangladesh"
+    },
+    "summary": "Software engineer & automation specialist (5+ yrs) focused on AML/CTF, KYC, fraud detection. Python, Java, AWS, ML/NLP. Master's in Cybersecurity.",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": ""
+      },
+      {
+        "label": "GitHub",
+        "url": ""
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "Bangladesh University of Professionals",
+      "studyType": "Masters",
+      "area": "Cyber Security",
+      "score": "GPA 3.92",
+      "startDate": "2024-01",
+      "endDate": "present"
+    },
+    {
+      "institution": "Khulna University",
+      "studyType": "B.Sc.",
+      "area": "CSE",
+      "score": "CGPA 3.09",
+      "startDate": "2016-01",
+      "endDate": "2020-12"
+    }
+  ],
+  "work": [
+    {
+      "company": "Standard Chartered Bank",
+      "position": "Senior Specialist, FCSO TM Solutions",
+      "startDate": "2025-05",
+      "endDate": "present",
+      "highlights": [
+        "Automated weekly analysis with Python & Hive",
+        "AI\u2011driven OCR tools for scanned docs",
+        "Risk tuning strategies for AML/CTF detection",
+        "Customer segmentation to improve compliance monitoring"
+      ],
+      "tags": [
+        "bank",
+        "aml",
+        "python",
+        "ai"
+      ]
+    },
+    {
+      "company": "Standard Chartered Bank",
+      "position": "Assistant Manager, SPOT, FCSO",
+      "startDate": "2024-03",
+      "endDate": "2025-04",
+      "highlights": [
+        "Impact assessments & data analysis (Hive, Oracle SQL, Pandas)",
+        "Automated reconciliation for detection scenarios",
+        "Fixed bugs & performance issues in Python tools",
+        "Optimized QC tools with Flask & Pandas"
+      ],
+      "tags": [
+        "bank",
+        "python",
+        "sql"
+      ]
+    },
+    {
+      "company": "BRAC IT Services Ltd.",
+      "position": "Software Engineer",
+      "startDate": "2021-10",
+      "endDate": "2024-02",
+      "highlights": [
+        "20+ RPA tools (Selenium, PyAutoGUI, ML)",
+        "Document extraction with OpenCV + Tesseract",
+        "Face recognition & liveness detection",
+        "REST APIs with Django & AWS Rekognition"
+      ],
+      "tags": [
+        "python",
+        "rpa",
+        "ai",
+        "aws"
+      ]
+    }
+  ],
+  "skills": [
+    "Python",
+    "Java",
+    "AWS (Lambda, Rekognition)",
+    "ML/NLP",
+    "Hive",
+    "Oracle SQL",
+    "OpenCV",
+    "Tesseract",
+    "Flask",
+    "Django"
+  ],
+  "projects": [
+    {
+      "name": "OCR Automation",
+      "summary": "AI-driven OCR for scanned documents with validation pipeline."
+    },
+    {
+      "name": "AML Rule Tuning Toolkit",
+      "summary": "Risk scenario tuning and monitoring automation."
+    }
+  ],
+  "show": {
+    "skills": true,
+    "projects": true
+  },
+  "variant_overrides": {
+    "US": {
+      "basics": {
+        "label": "Senior Specialist \u2013 Risk & Financial Crime (US version)"
+      }
+    },
+    "Canada": {},
+    "Germany": {},
+    "Malaysia": {},
+    "Education": {}
+  }
+}

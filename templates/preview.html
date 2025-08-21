@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="p-6">
+  {% set v = variant %}
+  {% include 'variants/' + v|lower + '.html' ignore missing %}
+  {# Fallback if missing #}
+  {% if false %}<div>Variant not found.</div>{% endif %}
+</div>
+{% endblock %}
